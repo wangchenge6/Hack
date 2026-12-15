@@ -8,7 +8,7 @@ Google Antigravity IDE 的本地化补丁工具（简体中文界面），当前
 - 自动定位 Antigravity 安装目录，校验 `Antigravity.exe` 版本号与文件 SHA-256 哈希
 - 安装前自动备份原始文件，支持一键还原
 - 附带 `Conflicts.ps1`：检测并清理旧版 DNS/mods 解锁残留（计划任务、服务、hosts、NRPT 规则、环境变量等）
-- 纯白背景 + 中文界面（已移除原版的俄语文字、VPN 推广模块与背景图）
+- 纯白背景 + 中文界面
 
 ## 使用
 
