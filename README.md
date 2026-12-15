@@ -39,4 +39,4 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\Install.ps1 -Action status
 
 - 本工具只绕过客户端区域资格检查；Google 登录及服务端仍可能按 IP/账号区域限制，通常需要可用的 VPN 才能正常登录，能否成功取决于 Google。
 - 修改官方客户端文件可能违反其服务条款，使用风险自负。
-- 原始补丁作者：NizeroXs，MIT License（见 `LICENSE.txt`）。
+- 参考 / 原始项目：[NizeroXs/RUSSKI-ANTIGRAVITY](https://github.com/NizeroXs/RUSSKI-ANTIGRAVITY)，MIT License（见 `LICENSE.txt`）。
