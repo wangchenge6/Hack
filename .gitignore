@@ -1,3 +1,4 @@
 *.bak
 release-manifest.json.*.bak
 dist/
+backup/

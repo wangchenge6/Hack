@@ -1,0 +1,13 @@
+﻿请先阅读！
+
+1. 关闭 ANTIGRAVITY！
+2. 双击 «安装.vbs»！
+3. ANTIGRAVITY 路径会自动检测；如果找不到，请手动选择文件夹！
+4. 点击「安装补丁」，完成后启动 ANTIGRAVITY！
+
+要恢复原版，请再次运行 «安装.vbs» 并点击「还原原版」！
+「旧备份清理…」可清理过期旧备份（保留当前版本备份）。
+备份保存在脚本同目录 backup\ 下（已加入 .gitignore，不会上传 GitHub）。
+本工具包已去除版本限制，适用于 WINDOWS 10/11 X64 上的 ANTIGRAVITY（任意包含 ineligible 特征的版本）！
+
+能否成功登录取决于 GOOGLE，无法保证！

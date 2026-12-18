@@ -1,0 +1,31 @@
+﻿Typora 去弹窗补丁（1.14.10 / 1.14.15）
+
+用法:
+  1. 关闭 Typora
+  2. 双击 启动.vbs（或右键 Typora-Patch.ps1 -> 使用 PowerShell 运行）
+  3. 点击「安装补丁」，完成后启动 Typora 即可
+
+效果:
+  - 拦截试用期 License Info 弹窗（窗口创建后从未显示，无白框闪烁）
+  - 隐藏主窗口左下角“未激活 ×”角标
+  - 不修改 app.asar，不影响正常编辑/导出
+  - 不写开机启动项
+  - 旧备份清理：界面「旧备份清理…」可清理旧版本备份与旧版破解残留（保留当前版本有效备份）
+
+原理:
+  - 在 Typora 安装目录放置 version.dll 代理（转发系统 version.dll 的 3 个导出），
+    进程启动时修补 USER32 延迟导入表中的 ShowWindow / SetWindowPos，
+    只拦截标题为 License Info（或 525x420 面板）的窗口显示。
+  - 在 %APPDATA%\Typora\themes\base.user.css 写入 CSS 规则，
+    用 transform/clip-path 隐藏 Typora 注入的未注册角标（其 inline !important 无法用 display 覆盖）。
+
+备份:
+  脚本同目录 backup\ 保存 app.asar.original、base.user.css.bak、version.dll.bak（如原本存在）
+
+命令行:
+  powershell -NoProfile -ExecutionPolicy Bypass -STA -File Typora-Patch.ps1 -Action status
+  powershell -NoProfile -ExecutionPolicy Bypass -STA -File Typora-Patch.ps1 -Action install
+  powershell -NoProfile -ExecutionPolicy Bypass -STA -File Typora-Patch.ps1 -Action restore
+
+  powershell -NoProfile -ExecutionPolicy Bypass -STA -File Typora-Patch.ps1 -Action cleanup-list
+  powershell -NoProfile -ExecutionPolicy Bypass -STA -File Typora-Patch.ps1 -Action cleanup
