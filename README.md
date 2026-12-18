@@ -1,6 +1,6 @@
 # Antigravity Patch CN（Windows x64）
 
-Google Antigravity IDE 的本地化补丁工具（简体中文界面），当前适配 **Antigravity 2.41.1**。
+Google Antigravity IDE 的本地化补丁工具（简体中文界面），当前适配 **Antigravity 2.41.3**。
 
 ## 功能
 
@@ -33,7 +33,7 @@ powershell -NoProfile -ExecutionPolicy Bypass -File .\Install.ps1 -Action status
 
 ## 版本支持
 
-`release-manifest.json` 记录了允许的版本号、原始/补丁后 SHA-256 以及替换数量（当前：`2.41.1`，25 处）。Antigravity 升级后需要重新计算新版本哈希并更新 manifest，否则工具会拒绝安装。
+`release-manifest.json` 记录了允许的版本号、原始/补丁后 SHA-256 以及替换数量（当前：`2.41.3`，25 处）。Antigravity 升级后需要重新计算新版本哈希并更新 manifest，否则工具会拒绝安装。
 
 ## 说明
 
