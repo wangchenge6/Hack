@@ -1,6 +1,8 @@
 # Changelog
 
-## 1.0.0
+版本号对应当前支持的最新 Typora 版本。
+
+## 1.14.15
 - 支持 Typora 1.14.10 ～ 1.14.15（Windows x64）
 - 通过 `version.dll` 代理拦截试用期 License Info 弹窗（窗口从未显示，无白框闪烁）
 - 通过 `base.user.css` 隐藏主窗口未激活角标

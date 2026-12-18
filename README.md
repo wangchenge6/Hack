@@ -6,8 +6,8 @@
 
 | 工具 | 当前版本 | 支持的应用版本 | 下载 | 发布页 |
 |---|---|---|---|---|
-| Antigravity-Patch-CN | 1.0.0 | Antigravity 2.40.0 ～ 2.41.3（Windows x64） | [Antigravity-Patch-CN.zip](https://github.com/wangchenge6/Hack/releases/download/Antigravity-Patch-CN-v1.0.0/Antigravity-Patch-CN.zip) | [发布页](https://github.com/wangchenge6/Hack/releases/tag/Antigravity-Patch-CN-v1.0.0) |
-| Typora-Patch | 1.0.0 | Typora 1.14.10 ～ 1.14.15（Windows x64） | [Typora-Patch.zip](https://github.com/wangchenge6/Hack/releases/download/Typora-Patch-v1.0.0/Typora-Patch.zip) | [发布页](https://github.com/wangchenge6/Hack/releases/tag/Typora-Patch-v1.0.0) |
+| Antigravity-Patch-CN | 2.41.3 | Antigravity 2.40.0 ～ 2.41.3（Windows x64） | [Antigravity-Patch-CN.zip](https://github.com/wangchenge6/Hack/releases/download/Antigravity-Patch-CN-v2.41.3/Antigravity-Patch-CN.zip) | [发布页](https://github.com/wangchenge6/Hack/releases/tag/Antigravity-Patch-CN-v2.41.3) |
+| Typora-Patch | 1.14.15 | Typora 1.14.10 ～ 1.14.15（Windows x64） | [Typora-Patch.zip](https://github.com/wangchenge6/Hack/releases/download/Typora-Patch-v1.14.15/Typora-Patch.zip) | [发布页](https://github.com/wangchenge6/Hack/releases/tag/Typora-Patch-v1.14.15) |
 
 全部发布记录：[Releases](https://github.com/wangchenge6/Hack/releases)
 
@@ -20,9 +20,11 @@
 
 两个工具**各自独立版本**，互不影响；某个工具更新时只发该工具的新版本：
 
-- 版本号：每个目录下有独立的 `VERSION` 文件（语义化版本，如 `1.0.0`），更新记录见各目录 `CHANGELOG.md`
+- 版本号规则：**版本号 = 当前支持的最新应用版本**（各目录 `VERSION` 文件）；更新记录见各目录 `CHANGELOG.md`
+  - Antigravity-Patch-CN 当前支持到 Antigravity 2.41.3 → 版本号 `2.41.3`
+  - Typora-Patch 当前支持到 Typora 1.14.15 → 版本号 `1.14.15`
 - Tag 格式：`<工具目录名>-v<版本>`，例如：
-  - `Antigravity-Patch-CN-v1.0.0`
-  - `Typora-Patch-v1.0.0`
+  - `Antigravity-Patch-CN-v2.41.3`
+  - `Typora-Patch-v1.14.15`
 - Release：每个 Tag 对应一个独立 Release，只包含该工具的 zip 压缩包；更新一个工具不会改动另一个工具的既有 Release，另一个工具继续使用原版本
-- 下载链接：主页表格中的链接精确指向各工具当前最新版本的 Release 附件；某工具发布新版本时同步更新该工具对应的版本号与链接即可（流程见 [RELEASE.md](RELEASE.md)）
+- 下载链接：主页表格中的链接精确指向各工具当前版本的 Release 附件；某工具发布新版本时同步更新该工具对应的版本号与链接即可（流程见 [RELEASE.md](RELEASE.md)）

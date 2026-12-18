@@ -2,11 +2,15 @@
 
 两个工具各自维护版本，更新其中一个时不会影响另一个。
 
+**版本号规则：版本号 = 当前支持的最新应用版本**
+- Antigravity-Patch-CN：支持到 2.41.3 时版本号为 `2.41.3`
+- Typora-Patch：支持到 1.14.15 时版本号为 `1.14.15`
+
 ## 1. 更新工具与版本号
 
 1. 修改目标工具目录（`Antigravity-Patch-CN/` 或 `Typora-Patch/`）中的文件
-2. 修改该目录的 `VERSION`（纯语义化版本，如 `1.0.0` → `1.0.1`）
-3. 在该目录的 `CHANGELOG.md` 顶部添加本次变更
+2. 修改该目录的 `VERSION` 为当前支持的最新应用版本（如 Antigravity 升级支持到 `2.42.0`，则改为 `2.42.0`）
+3. 在该目录的 `CHANGELOG.md` 顶部添加本次变更（版本号写新的应用版本）
 4. 更新根 `README.md` 表格中该工具的「当前版本 / 下载 / 发布页」链接（只改这一行）
 
 ## 2. 提交与打标签
@@ -20,13 +24,13 @@ git push origin main
 Tag 规则：`<工具目录名>-v<版本>`，两个工具互不冲突：
 
 ```powershell
-# Antigravity-Patch-CN 发新版本时
-git tag -a Antigravity-Patch-CN-v1.0.1 -m "Antigravity-Patch-CN v1.0.1"
-git push origin Antigravity-Patch-CN-v1.0.1
+# Antigravity-Patch-CN 发新版本时（示例：支持到 2.42.0）
+git tag -a Antigravity-Patch-CN-v2.42.0 -m "Antigravity-Patch-CN v2.42.0"
+git push origin Antigravity-Patch-CN-v2.42.0
 
-# Typora-Patch 发新版本时
-git tag -a Typora-Patch-v1.0.1 -m "Typora-Patch v1.0.1"
-git push origin Typora-Patch-v1.0.1
+# Typora-Patch 发新版本时（示例：支持到 1.14.16）
+git tag -a Typora-Patch-v1.14.16 -m "Typora-Patch v1.14.16"
+git push origin Typora-Patch-v1.14.16
 ```
 
 ## 3. 打包与发布
@@ -41,7 +45,7 @@ git push origin Typora-Patch-v1.0.1
 ```powershell
 # 示例（需 GH_TOKEN 或已登录 gh/git 凭据）
 curl -X POST -H "Authorization: Bearer <TOKEN>" -H "Content-Type: application/json" `
-  -d '{"tag_name":"Typora-Patch-v1.0.1","name":"Typora-Patch v1.0.1","body":"更新说明"}' `
+  -d '{"tag_name":"Antigravity-Patch-CN-v2.42.0","name":"Antigravity-Patch-CN v2.42.0","body":"更新说明"}' `
   https://api.github.com/repos/wangchenge6/Hack/releases
 ```
 
