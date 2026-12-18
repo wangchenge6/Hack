@@ -1,4 +1,8 @@
-﻿Typora 去弹窗补丁（1.14.10 / 1.14.15）
+﻿Typora 去弹窗补丁（支持 Typora 1.14.10 ～ 1.14.15，Windows x64）
+
+版本支持:
+  - Typora 1.14.10 / 1.14.15（Windows x64）
+  - 不依赖 app.asar 版本，无版本号硬校验
 
 用法:
   1. 关闭 Typora
