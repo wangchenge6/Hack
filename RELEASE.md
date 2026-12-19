@@ -2,6 +2,8 @@
 
 两个工具各自维护版本，更新其中一个时不会影响另一个。
 
+**历史版本保留：发布新版本时只新增该工具的 Tag / Release / zip，绝不删除旧的 Tag / Release / 附件；旧版本永久保留供下载。**
+
 **版本号规则：版本号 = 当前支持的最新应用版本**
 - Antigravity-Patch-CN：支持到 2.42.0 时版本号为 `2.42.0`
 - Typora-Patch：支持到 1.14.15 时版本号为 `1.14.15`
@@ -49,4 +51,4 @@ curl -X POST -H "Authorization: Bearer <TOKEN>" -H "Content-Type: application/js
   https://api.github.com/repos/wangchenge6/Hack/releases
 ```
 
-上传附件后，另一个工具不需要任何操作，其最新 Release 保持原样。
+上传附件后，另一个工具不需要任何操作，其最新 Release 保持原样；本工具的旧版本 Release 也保持不变。
