@@ -11,16 +11,6 @@
 
 全部发布记录：[Releases](https://github.com/wangchenge6/Hack/releases)
 
-## 历史版本（永久保留）
-
-发布新版本时只**新增**对应工具的新 Tag/Release，不删除旧版本；旧版本仍可下载：
-
-- Antigravity-Patch-CN
-  - [v2.42.0（当前）](https://github.com/wangchenge6/Hack/releases/tag/Antigravity-Patch-CN-v2.42.0) · [下载](https://github.com/wangchenge6/Hack/releases/download/Antigravity-Patch-CN-v2.42.0/Antigravity-Patch-CN.zip)
-  - [v2.41.3（历史）](https://github.com/wangchenge6/Hack/releases/tag/Antigravity-Patch-CN-v2.41.3) · [下载](https://github.com/wangchenge6/Hack/releases/download/Antigravity-Patch-CN-v2.41.3/Antigravity-Patch-CN.zip)
-- Typora-Patch
-  - [v1.14.15（当前）](https://github.com/wangchenge6/Hack/releases/tag/Typora-Patch-v1.14.15) · [下载](https://github.com/wangchenge6/Hack/releases/download/Typora-Patch-v1.14.15/Typora-Patch.zip)
-
 ## 工具说明
 
 - [Antigravity-Patch-CN](Antigravity-Patch-CN/) — Google Antigravity 区域资格补丁：`ineligible → inexigible`，不限版本、自动定位安装目录，支持还原与旧备份清理
