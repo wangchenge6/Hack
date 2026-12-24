@@ -2,6 +2,9 @@
 
 版本号对应当前支持的最新 Antigravity 版本。
 
+## 2.43.0
+- 适配 Antigravity 2.43.0：更新后 `language_server.exe` 仍含 26 处 `ineligible`，已验证安装（→ 26 处 `inexigible`）、还原、再次安装及启动均正常
+
 ## 2.42.0
 - 适配 Antigravity 2.42.0：更新后 `language_server.exe` 仍含 25 处 `ineligible`，已验证安装（→ 25 处 `inexigible`）、还原、再次安装及启动均正常
 
